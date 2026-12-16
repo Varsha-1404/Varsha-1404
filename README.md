@@ -17,17 +17,17 @@
 
 <img src="./divider.svg" width="100%" />
 
-### ✦ what i'm into
+### ✦ What I'm Into
 
-- ⚡ **electrostatics &amp; magnetism** — how charges, dipoles &amp; local interactions build fields and order out of chaos
-- 🌌 **visualizing physics** — making abstract equations move in python instead of leaving them stuck on paper
-- 🧲 **late-night experiments** — spinning up small simulations, tweaking parameters &amp; seeing what breaks
+- ⚡ **Electrostatics &amp; Magnetism** — how charges, dipoles &amp; local interactions build fields and order out of chaos
+- 🌌 **Visualizing Physics** — making abstract equations move in Python instead of leaving them stuck on paper
+- 🧲 **Late-Night Experiments** — spinning up small simulations, tweaking parameters &amp; seeing what breaks
 
 <br />
 
 <img src="./divider.svg" width="100%" />
 
-### ✦ playground
+### ✦ Playground
 
 <table>
   <tr>
@@ -56,7 +56,7 @@
 
 <img src="./divider.svg" width="100%" />
 
-### ✦ contribution cosmos
+### ✦ Contribution Cosmos
 
 <div align="center">
   <picture>
@@ -64,4 +64,10 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Varsha-1404/Varsha-1404/output/github-contribution-grid-snake.svg" />
     <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Varsha-1404/Varsha-1404/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
+  <br />
+  <a href="https://varsha-1404.github.io/Varsha-1404/">
+    <img src="./play_snake.svg" alt="Guide the Snake with Your Pointer" width="520" />
+  </a>
+  <br />
+  <sub>Move or drag your pointer on the interactive canvas to rotate the snake and guide it toward the glowing point.</sub>
 </div>

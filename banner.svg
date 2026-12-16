@@ -207,8 +207,8 @@
       </text>
 
       <!-- Main Title -->
-      <text x="0" y="84" fill="url(#titleGrad)" filter="url(#titleGlow)" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.5">
-        hey, i'm varsha ✦
+      <text x="0" y="84" fill="url(#titleGrad)" filter="url(#titleGlow)" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.5">
+        Hi, I'm Varsha ✦
       </text>
 
       <!-- Subtitle -->

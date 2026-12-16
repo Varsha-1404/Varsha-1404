@@ -42,7 +42,7 @@
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/Varsha-1404/brownian-diffusion-monte-carlo">
-        <img src="https://raw.githubusercontent.com/Varsha-1404/brownian-diffusion-monte-carlo/main/3_bell_curve_evolution.png" alt="Brownian Drift Diffusion" width="100%" />
+        <img src="https://raw.githubusercontent.com/Varsha-1404/brownian-diffusion-monte-carlo/main/3_bell_curve_evolution.png" alt="Particle Diffusion Sims" width="100%" />
       </a>
       <br />
       <b><a href="https://github.com/Varsha-1404/brownian-diffusion-monte-carlo">✨ Random Walk Waves</a></b>

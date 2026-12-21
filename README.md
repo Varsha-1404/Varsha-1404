@@ -32,6 +32,46 @@
 <table>
   <tr>
     <td width="50%" align="center">
+      <a href="https://github.com/Varsha-1404/spin-precession-llg">
+        <img src="https://raw.githubusercontent.com/Varsha-1404/spin-precession-llg/main/figures/bloch_sphere.png" alt="Spin Precession on the Bloch Sphere" width="100%" />
+      </a>
+      <br />
+      <b><a href="https://github.com/Varsha-1404/spin-precession-llg">🌀 Spin Precession &amp; LLG Damping</a></b>
+      <br />
+      <sub>Watching an electron spin spiral toward the field vs real Fe(001) data.</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Varsha-1404/graphene-band-structure">
+        <img src="https://raw.githubusercontent.com/Varsha-1404/graphene-band-structure/main/figures/graphene_dirac_cones.png" alt="Graphene Dirac Cones" width="100%" />
+      </a>
+      <br />
+      <b><a href="https://github.com/Varsha-1404/graphene-band-structure">⬡ Graphene Dirac Cones</a></b>
+      <br />
+      <sub>Tight-binding bands meeting at K vs a real graphene Dirac peak.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Varsha-1404/quantum-tunneling-1d">
+        <img src="https://raw.githubusercontent.com/Varsha-1404/quantum-tunneling-1d/main/figures/wavepacket_snapshots.png" alt="1D Quantum Tunneling" width="100%" />
+      </a>
+      <br />
+      <b><a href="https://github.com/Varsha-1404/quantum-tunneling-1d">🌊 Quantum Tunneling</a></b>
+      <br />
+      <sub>Wavepackets slipping past barriers &amp; real 10 K Si tunnel junctions.</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Varsha-1404/quantum-circuit-scratch">
+        <img src="https://raw.githubusercontent.com/Varsha-1404/quantum-circuit-scratch/main/figures/theory_vs_experiment.png" alt="Quantum Circuits vs Hardware" width="100%" />
+      </a>
+      <br />
+      <b><a href="https://github.com/Varsha-1404/quantum-circuit-scratch">⚛️ Quantum Circuits vs Hardware</a></b>
+      <br />
+      <sub>Pure NumPy 2-qubit gates next to real IQM Emerald hardware noise.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
       <a href="https://github.com/Varsha-1404/ising-2d-monte-carlo">
         <img src="https://raw.githubusercontent.com/Varsha-1404/ising-2d-monte-carlo/main/figures/observables_summary.png" alt="2D Ising Model" width="100%" />
       </a>
@@ -41,16 +81,20 @@
       <sub>Watching magnetic order melt across the critical point.</sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/Varsha-1404/brownian-diffusion-monte-carlo">
-        <img src="https://raw.githubusercontent.com/Varsha-1404/brownian-diffusion-monte-carlo/main/3_bell_curve_evolution.png" alt="Particle Diffusion Sims" width="100%" />
+      <a href="https://github.com/Varsha-1404/pn-junction-diode">
+        <img src="https://raw.githubusercontent.com/Varsha-1404/pn-junction-diode/main/figures/theory_vs_experiment.png" alt="p-n Junction Diodes" width="100%" />
       </a>
       <br />
-      <b><a href="https://github.com/Varsha-1404/brownian-diffusion-monte-carlo">✨ Random Walk Waves</a></b>
+      <b><a href="https://github.com/Varsha-1404/pn-junction-diode">🔌 p-n Junction Diodes</a></b>
       <br />
-      <sub>Drifting particles spreading into glowing bell curves.</sub>
+      <sub>Textbook Shockley curves tested against 1N34A, 1N4148 &amp; 1N4007.</sub>
     </td>
   </tr>
 </table>
+
+<div align="center">
+  <sub>Also in the sandbox: <a href="https://github.com/Varsha-1404/brownian-diffusion-monte-carlo"><b>✨ Random Walk Waves</b></a> — drifting particles spreading into glowing bell curves.</sub>
+</div>
 
 <br />
 
